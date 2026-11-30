@@ -1,1 +1,1 @@
-print("vvce Mysuru");
+print("vvce Mys");
